@@ -1,0 +1,6 @@
+{
+  "name": "Forge Oil & Gas | AI Workforce Intelligence",
+  "description": "Executive attrition analytics, predictive workforce modeling, and retention scenario simulation for Forge Oil and Gas (Calgary, AB).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
